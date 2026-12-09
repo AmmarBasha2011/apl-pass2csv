@@ -1,20 +1,20 @@
 {
-  "name": "pass2csv",
-  "package": "pass2csv",
-  "version": "1.0.0",
-  "title": "مكتبة pass2csv — مكتبة pass2csv للغة APL للغة APL",
-  "description": "مكتبة pass2csv للغة APL. كلمات عربية للغة APL تلف حزمة pass2csv.",
-  "entry": "pass2csv_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pass2csv"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pass2csv"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pass2csv"
+ "name": "pass2csv",
+ "package": "pass2csv",
+ "version": "1.0.0",
+ "title": "مكتبة pass2csv للغة APL",
+ "description": "مكتبة pass2csv للغة APL. كلمات عربية للغة APL تلف حزمة pass2csv.",
+ "entry": "pass2csv_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pass2csv"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pass2csv"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pass2csv"
 }
