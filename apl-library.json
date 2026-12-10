@@ -3,7 +3,7 @@
  "package": "pass2csv",
  "version": "1.0.0",
  "title": "مكتبة pass2csv للغة APL",
- "description": "مكتبة pass2csv للغة APL. كلمات عربية للغة APL تلف حزمة pass2csv.",
+ "description": "تصدير كلمات المرور المخزّنة إلى CSV بأسماء عربية: التحليل والكتابة.",
  "entry": "pass2csv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
